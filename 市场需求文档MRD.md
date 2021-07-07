@@ -7,8 +7,8 @@
 #### MRD2：项目管理能力（Github仓库管理、痕迹）
 - 已使用issue管理团队 演讲
 - APP_team仓库
-   - issue共  条，[链接](https://github.com/yunizizi/APP_team/issues?q=is%3Aissue+is%3Aclosed)
-   - "提交"共 条，[链接](https://github.com/yunizizi/APP_team/commits/main)
+   - issue共 26 条，[链接](https://github.com/yunizizi/APP_team/issues?q=is%3Aissue+is%3Aclosed)
+   - "提交"共 30 条，[链接](https://github.com/yunizizi/APP_team/commits/main)
 - APP_CMS仓库
-   - issue共  条，[链接](https://github.com/yunizizi/APP_cms/issues?q=is%3Aissue+is%3Aclosed)
-   - "提交"共 条，[链接](https://github.com/yunizizi/APP_cms/commits/main)
+   - issue共 23 条，[链接](https://github.com/yunizizi/APP_cms/issues?q=is%3Aissue+is%3Aclosed)
+   - "提交"共 20 条，[链接](https://github.com/yunizizi/APP_cms/commits/main)
